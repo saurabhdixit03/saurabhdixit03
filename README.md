@@ -1,18 +1,18 @@
 # Hi, I'm Saurabh Dixit 👋
 
-### Software Developer | Java • Spring Boot • Python | MCA Graduate
+### Software Developer | Java • Spring Boot • React • TypeScript • Python | MCA Graduate
 
-* 💻 Building full-stack applications with **Java, Spring Boot and React**
-* ⚙️ Experienced with **REST APIs, Spring Security (JWT), Spring Data JPA and Hibernate**
-* 🤖 Exploring **Spring AI and Generative AI** to build AI-powered features
-* 📊 Building **Python data pipelines** with Pandas, PySpark, PostgreSQL and Streamlit
-* 🗄️ Working with **MySQL, PostgreSQL** and relational database design
-* 🧠 Strong understanding of **OOP, Collections, Streams and layered architecture**
-* 🌱 Growing my skills in deployment and production-level engineering
-* 🔍 Open to **Software Developer, Java Backend and Full Stack** roles, and freelance projects
-* 🌐 Portfolio: **[saurabhdixit03.github.io/portfolio-saurabh](https://saurabhdixit03.github.io/portfolio-saurabh/)**
-* 📍 Pune, Maharashtra
-* 📫 Reach me at **[saurabhdixit.dev@gmail.com](mailto:saurabhdixit.dev@gmail.com)**
+- 💻 Building full-stack applications with **Java, Spring Boot and React**
+- ⚙️ Experienced with **REST APIs, Spring Security (JWT), Spring Data JPA and Hibernate**
+- 🤖 Exploring **Spring AI and Generative AI** to build AI-powered features
+- 📊 Building **Python data pipelines** with Pandas, PySpark, PostgreSQL and Streamlit
+- 🗄️ Working with **MySQL, PostgreSQL** and relational database design
+- 🧠 Strong understanding of **OOP, Collections, Streams and layered architecture**
+- 🌱 Growing my skills in deployment and production-level engineering
+- 🔍 Open to **Software Developer, Java Backend and Full Stack** roles, and freelance projects
+- 🌐 Portfolio: **[saurabhdixit03.github.io/portfolio-saurabh](https://saurabhdixit03.github.io/portfolio-saurabh/)**
+- 📍 Pune, Maharashtra
+- 📫 Reach me at **[saurabhdixit.dev@gmail.com](mailto:saurabhdixit.dev@gmail.com)**
 
 ---
 
@@ -20,9 +20,10 @@
 
 | Project | What it does | Tech |
 |---|---|---|
-| [**Smart Mess**](https://github.com/saurabhdixit03/smart-mess) | Two-portal meal planning and mess operations platform with JWT role-based access, billing, analytics and Spring AI feedback analysis | Java, Spring Boot, Spring AI, MySQL, React, TypeScript |
+| [**Smart Mess**](https://github.com/saurabhdixit03/smart-mess) | Meal planning and mess operations platform with customer and owner portals, JWT authentication, billing, analytics and AI-powered feedback analysis | Java, Spring Boot, Spring AI, MySQL, React, TypeScript |
 | [**CarGarage**](https://github.com/saurabhdixit03/cargarage) | Automotive service platform with appointment booking, customer records and automated email notifications | Java, Spring Boot, Hibernate, React, MySQL |
 | [**Financial Customer Intelligence**](https://github.com/saurabhdixit03/financial-customer-intelligence) | End-to-end data pipeline with Customer 360, segmentation, loan readiness and a Streamlit dashboard | Python, PostgreSQL, Pandas, PySpark, Streamlit |
+| [**Hospitality Website**](https://github.com/saurabhdixit03/hospitality-web-experience) | Responsive bilingual hospitality website featuring English and Marathi experiences, hotel information, menu, gallery and visit pages | React, TypeScript, Vite, Tailwind CSS |
 
 ---
 
@@ -72,5 +73,7 @@
 ## Connect With Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-EF6C32?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saurabhdixit03.github.io/portfolio-saurabh/)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabhdixit03/)
+
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saurabhdixit.dev@gmail.com)
